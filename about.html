@@ -1,225 +1,223 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-noir-burgundy">
-    <title>가양 셔츠룸 모음 — 첫 방문자를 위한 시간대별 분위기와 구성원 정보</title>
-    <meta name="description" content="가양 셔츠룸 모음의 시간대별 분위기와 구성원 특징, 방문 전 체크할 실용 정보를 제공합니다. 실제 방문자들이 전하는 디테일을 확인하세요.">
-    <meta name="keywords" content="가양 셔츠룸 모음, 셔츠룸, 가양, 셔츠룸 정보, 가양 셔츠룸 시간대">
-    <link rel="canonical" href="https://gayang-shirt-review.hardcoreroom.com/about.html">
-    <meta property="og:title" content="가양 셔츠룸 모음 — 첫 방문자를 위한 시간대별 분위기와 구성원 정보">
-    <meta property="og:description" content="가양 셔츠룸 모음의 시간대별 분위기와 구성원 특징, 방문 전 체크할 실용 정보를 제공합니다. 실제 방문자들이 전하는 디테일을 확인하세요.">
-    <meta property="og:url" content="https://gayang-shirt-review.hardcoreroom.com/about.html">
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            background-color: #0a0a0a;
-            color: #e0d5c1;
-            font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.72;
-            letter-spacing: -0.01em;
-            -webkit-font-smoothing: antialiased;
-        }
-        .n-nav-gawl {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(10, 10, 10, 0.92);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(180, 130, 110, 0.18);
-            padding: 16px 24px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .n-nav-gawl a {
-            color: #c4a08a;
-            text-decoration: none;
-            font-size: 0.92rem;
-            letter-spacing: 0.02em;
-            transition: color 0.3s ease;
-        }
-        .n-nav-gawl a:hover {
-            color: #dbb8a0;
-        }
-        .n-nav-gawl .brand {
-            font-weight: 600;
-            font-size: 1.05rem;
-            color: #d4b896;
-            letter-spacing: 0.04em;
-        }
-        .t-wrap-vdhw {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 48px 24px 64px;
-        }
-        .n-main-3th0 h1 {
-            font-size: 2.2rem;
-            font-weight: 500;
-            color: #d6bfa5;
-            margin-bottom: 8px;
-            letter-spacing: -0.02em;
-            line-height: 1.35;
-        }
-        .n-main-3th0 .sub-lead {
-            font-size: 1rem;
-            color: #9e8a78;
-            margin-bottom: 48px;
-            font-weight: 300;
-        }
-        .k-ico-l6c5 {
-            display: flex;
-            gap: 24px;
-            flex-wrap: wrap;
-            margin: 40px 0;
-            padding: 28px 0;
-            border-top: 1px solid rgba(180, 130, 110, 0.14);
-            border-bottom: 1px solid rgba(180, 130, 110, 0.14);
-        }
-        .k-ico-l6c5 .info-pill {
-            background: rgba(180, 130, 110, 0.08);
-            border: 1px solid rgba(180, 130, 110, 0.2);
-            border-radius: 40px;
-            padding: 8px 20px;
-            font-size: 0.82rem;
-            color: #c4a08a;
-            letter-spacing: 0.03em;
-        }
-        .content-block {
-            margin-bottom: 40px;
-        }
-        .content-block h2 {
-            font-size: 1.35rem;
-            font-weight: 500;
-            color: #dbb8a0;
-            margin-bottom: 16px;
-            letter-spacing: -0.01em;
-            border-left: 3px solid rgba(180, 130, 110, 0.5);
-            padding-left: 14px;
-        }
-        .content-block p {
-            margin-bottom: 14px;
-            color: #c0b2a2;
-            font-size: 0.98rem;
-        }
-        .q-foot-2mf4 {
-            margin-top: 56px;
-            padding-top: 28px;
-            border-top: 1px solid rgba(180, 130, 110, 0.15);
-            font-size: 0.78rem;
-            color: #6b5e52;
-            text-align: center;
-            letter-spacing: 0.03em;
-        }
-        .highlight-note {
-            background: rgba(140, 90, 70, 0.12);
-            border-radius: 12px;
-            padding: 20px 24px;
-            margin: 28px 0;
-            color: #d4bda8;
-            font-size: 0.92rem;
-            border: 1px solid rgba(180, 130, 110, 0.12);
-        }
-        @media (max-width: 768px) {
-            .t-wrap-vdhw {
-                padding: 32px 18px 48px;
-            }
-            .n-main-3th0 h1 {
-                font-size: 1.7rem;
-            }
-            .n-nav-gawl {
-                padding: 14px 18px;
-                flex-wrap: wrap;
-                gap: 8px;
-            }
-            .k-ico-l6c5 {
-                gap: 12px;
-            }
-            .content-block h2 {
-                font-size: 1.15rem;
-            }
-        }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>가양 셔츠룸 모음 — 첫 방문자를 위한 시간대별 분위기와 구성원 정보</title>
+ <meta name="description" content="가양 셔츠룸 모음의 시간대별 분위기와 구성원 특징, 방문 전 체크할 실용 정보를 제공합니다. 실제 방문자들이 전하는 디테일을 확인하세요.">
+ <meta name="keywords" content="가양 셔츠룸 모음, 셔츠룸, 가양, 셔츠룸 정보, 가양 셔츠룸 시간대">
+ <link rel="canonical" href="https://gayang-shirt-review.hardcoreroom.com/about.html">
+ <meta property="og:title" content="가양 셔츠룸 모음 — 첫 방문자를 위한 시간대별 분위기와 구성원 정보">
+ <meta property="og:description" content="가양 셔츠룸 모음의 시간대별 분위기와 구성원 특징, 방문 전 체크할 실용 정보를 제공합니다. 실제 방문자들이 전하는 디테일을 확인하세요.">
+ <meta property="og:url" content="https://gayang-shirt-review.hardcoreroom.com/about.html">
+ <style>
+ body {
+ margin: 0;
+ padding: 0;
+ background-color: #0a0a0a;
+ color: #e0d5c1;
+ font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+ line-height: 1.72;
+ letter-spacing: -0.01em;
+ -webkit-font-smoothing: antialiased;
+ }
+ .n-nav-gawl {
+ position: sticky;
+ top: 0;
+ z-index: 100;
+ background: rgba(10, 10, 10, 0.92);
+ backdrop-filter: blur(20px);
+ -webkit-backdrop-filter: blur(20px);
+ border-bottom: 1px solid rgba(180, 130, 110, 0.18);
+ padding: 16px 24px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+ .n-nav-gawl a {
+ color: #c4a08a;
+ text-decoration: none;
+ font-size: 0.92rem;
+ letter-spacing: 0.02em;
+ transition: color 0.3s ease;
+ }
+ .n-nav-gawl a:hover {
+ color: #dbb8a0;
+ }
+ .n-nav-gawl .brand {
+ font-weight: 600;
+ font-size: 1.05rem;
+ color: #d4b896;
+ letter-spacing: 0.04em;
+ }
+ .t-wrap-vdhw {
+ max-width: 780px;
+ margin: 0 auto;
+ padding: 48px 24px 64px;
+ }
+ .n-main-3th0 h1 {
+ font-size: 2.2rem;
+ font-weight: 500;
+ color: #d6bfa5;
+ margin-bottom: 8px;
+ letter-spacing: -0.02em;
+ line-height: 1.35;
+ }
+ .n-main-3th0 .sub-lead {
+ font-size: 1rem;
+ color: #9e8a78;
+ margin-bottom: 48px;
+ font-weight: 300;
+ }
+ .k-ico-l6c5 {
+ display: flex;
+ gap: 24px;
+ flex-wrap: wrap;
+ margin: 40px 0;
+ padding: 28px 0;
+ border-top: 1px solid rgba(180, 130, 110, 0.14);
+ border-bottom: 1px solid rgba(180, 130, 110, 0.14);
+ }
+ .k-ico-l6c5 .info-pill {
+ background: rgba(180, 130, 110, 0.08);
+ border: 1px solid rgba(180, 130, 110, 0.2);
+ border-radius: 40px;
+ padding: 8px 20px;
+ font-size: 0.82rem;
+ color: #c4a08a;
+ letter-spacing: 0.03em;
+ }
+ .content-block {
+ margin-bottom: 40px;
+ }
+ .content-block h2 {
+ font-size: 1.35rem;
+ font-weight: 500;
+ color: #dbb8a0;
+ margin-bottom: 16px;
+ letter-spacing: -0.01em;
+ border-left: 3px solid rgba(180, 130, 110, 0.5);
+ padding-left: 14px;
+ }
+ .content-block p {
+ margin-bottom: 14px;
+ color: #c0b2a2;
+ font-size: 0.98rem;
+ }
+ .q-foot-2mf4 {
+ margin-top: 56px;
+ padding-top: 28px;
+ border-top: 1px solid rgba(180, 130, 110, 0.15);
+ font-size: 0.78rem;
+ color: #6b5e52;
+ text-align: center;
+ letter-spacing: 0.03em;
+ }
+ .highlight-note {
+ background: rgba(140, 90, 70, 0.12);
+ border-radius: 12px;
+ padding: 20px 24px;
+ margin: 28px 0;
+ color: #d4bda8;
+ font-size: 0.92rem;
+ border: 1px solid rgba(180, 130, 110, 0.12);
+ }
+ @media (max-width: 768px) {
+ .t-wrap-vdhw {
+ padding: 32px 18px 48px;
+ }
+ .n-main-3th0 h1 {
+ font-size: 1.7rem;
+ }
+ .n-nav-gawl {
+ padding: 14px 18px;
+ flex-wrap: wrap;
+ gap: 8px;
+ }
+ .k-ico-l6c5 {
+ gap: 12px;
+ }
+ .content-block h2 {
+ font-size: 1.15rem;
+ }
+ }
+ </style>
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
-    <nav class="n-nav-gawl">
-        <span class="brand">가양 블랙북</span>
-        <div>
-            <a href="https://gayang-shirt-review.hardcoreroom.com">모음</a>&nbsp;&nbsp;
-            <a href="https://gayang-shirt-review.hardcoreroom.com/info">정보</a>&nbsp;&nbsp;
-            <a href="https://gayang-shirt-review.hardcoreroom.com/guide">가이드</a>
-        </div>
-    </nav>
+ <nav class="n-nav-gawl">
+ <span class="brand">가양 블랙북</span>
+ <div>
+ <a href="https://gayang-shirt-review.hardcoreroom.com">모음</a>&nbsp;&nbsp;
+ <a href="https://gayang-shirt-review.hardcoreroom.com/info">정보</a>&nbsp;&nbsp;
+ <a href="https://gayang-shirt-review.hardcoreroom.com/guide">가이드</a>
+ </div>
+ </nav>
 
-    <div class="t-wrap-vdhw">
-        <main class="n-main-3th0">
-            <h1>가양 셔츠룸 모음 — 첫 방문 전에 읽어두면 좋을 정보들</h1>
-            <p class="sub-lead">시간대별 분위기 차이, 구성원 유형, 방문 목적에 따른 선택 기준까지. 허투루 읽고 가도 나중엔 찾게 되는 실용 노트.</p>
+ <div class="t-wrap-vdhw">
+ <main class="n-main-3th0">
+ <h1>가양 셔츠룸 모음 — 첫 방문 전에 읽어두면 좋을 정보들</h1>
+ <p class="sub-lead">시간대별 분위기 차이, 구성원 유형, 방문 목적에 따른 선택 기준까지. 허투루 읽고 가도 나중엔 찾게 되는 실용 노트.</p>
 
-            <div class="k-ico-l6c5">
-                <span class="info-pill">이른 저녁 7시–9시</span>
-                <span class="info-pill">골든타임 10시–12시</span>
-                <span class="info-pill">1인 방문 가능</span>
-                <span class="info-pill">2–4인 최적</span>
-                <span class="info-pill">평일 텐션</span>
-                <span class="info-pill">주말 피크</span>
-            </div>
+ <div class="k-ico-l6c5">
+ <span class="info-pill">이른 저녁 7시–9시</span>
+ <span class="info-pill">골든타임 10시–12시</span>
+ <span class="info-pill">1인 방문 가능</span>
+ <span class="info-pill">2–4인 최적</span>
+ <span class="info-pill">평일 텐션</span>
+ <span class="info-pill">주말 피크</span>
+ </div>
 
-            <section class="content-block">
-                <h2>시간대별 분위기는 생각보다 많이 다르다</h2>
-                <p>가양 셔츠룸 모임 중에서도 같은 공간이라도 저녁 7시에 들어섰을 때랑 밤 11시에 들어섰을 때 체감이 완전히 다르다는 얘길 자주 듣는다. 이른 시간대는 대체로 조용하고 차분한 흐름이라 처음 방문하는 사람이 적응하기 편하다. 음악 볼륨도 상대적으로 낮고, 스태프들이 한 명 한 명에게 신경을 더 써주는 편이다. 실제로 혼자 와서 분위기만 살짝 보고 가고 싶다는 분들은 일부러 8시 전에 예약을 잡기도 한다.</p>
-                <p>
-                    반면 10시에서 자정 사이는 이른바 피크 타임이다. 방이 빠르게 차고, 전체적인 텐션이 올라간다. 구성원들의 움직임도 활발해지고, 여러 테이블이 동시에 돌아가는 느낌이라 혼자 있기보다는 2인 이상 소규모 모임이 오히려 잘 녹아든다. 새벽 1시가 넘으면 다시 차분해지는 공간도 있고, 반대로 더 달아오르는 곳도 있으니 사전에 전화로 물어보는 게 가장 정확하다.
-                </p>
-            </section>
+ <section class="content-block">
+ <h2>시간대별 분위기는 생각보다 많이 다르다</h2>
+ <p>가양 셔츠룸 모임 중에서도 같은 공간이라도 저녁 7시에 들어섰을 때랑 밤 11시에 들어섰을 때 체감이 완전히 다르다는 얘길 자주 듣는다. 이른 시간대는 대체로 조용하고 차분한 흐름이라 처음 방문하는 사람이 적응하기 편하다. 음악 볼륨도 상대적으로 낮고, 스태프들이 한 명 한 명에게 신경을 더 써주는 편이다. 실제로 혼자 와서 분위기만 살짝 보고 가고 싶다는 분들은 일부러 8시 전에 예약을 잡기도 한다.</p>
+ <p>
+ 반면 10시에서 자정 사이는 이른바 피크 타임이다. 방이 빠르게 차고, 전체적인 텐션이 올라간다. 구성원들의 움직임도 활발해지고, 여러 테이블이 동시에 돌아가는 느낌이라 혼자 있기보다는 2인 이상 소규모 모임이 오히려 잘 녹아든다. 새벽 1시가 넘으면 다시 차분해지는 공간도 있고, 반대로 더 달아오르는 곳도 있으니 사전에 전화로 물어보는 게 가장 정확하다.
+ </p>
+ </section>
 
-            <section class="content-block">
-                <h2>구성원 스타일을 미리 알아두면 선택이 빨라진다</h2>
-                <p>
-                    가양 셔츠룸 모음 중에서는 각 공간마다 구성원 분위기가 꽤 다르게 세팅되어 있다. 어떤 곳은 시크하고 도시적인 느낌으로, 대화가 능숙하고 분위기를 리드하는 스타일이 많다. 다른 곳은 좀 더 소프트하고 프렌들리한 감성이라서, 긴장을 풀고 편하게 얘기할 수 있는 분위기를 선호하는 사람들에게 맞는다. 방문 목적이 단순한 술자리인지, 아니면 정말 긴 하루를 마무리하는 힐링인지에 따라 어울리는 곳이 갈린다는 게 여러 방문자들의 중론이다.
-                </p>
-                <p>
-                    또 하나 중요한 건, 구성원의 나이대와 경력 폭이다. 가양 지역은 신규로 시작한 분들과 오래된 베테랑이 공존하는 구도라서, 누구를 만나느냐에 따라 대화의 결이 확 바뀐다. 이 정보는 온라인에서는 거의 공개되지 않고, 실제로 가본 사람들 사이에서만 구전처럼 돌기 때문에 처음 가는 분들이 놓치기 쉬운 포인트다. 방문 전에 "오늘은 어떤 스타일을 만나고 싶다"라고 요청하면 대부분의 공간에서 최대한 맞춰주려고 노력한다.
-                </p>
-            </section>
+ <section class="content-block">
+ <h2>구성원 스타일을 미리 알아두면 선택이 빨라진다</h2>
+ <p>
+ 가양 셔츠룸 모음 중에서는 각 공간마다 구성원 분위기가 꽤 다르게 세팅되어 있다. 어떤 곳은 시크하고 도시적인 느낌으로, 대화가 능숙하고 분위기를 리드하는 스타일이 많다. 다른 곳은 좀 더 소프트하고 프렌들리한 감성이라서, 긴장을 풀고 편하게 얘기할 수 있는 분위기를 선호하는 사람들에게 맞는다. 방문 목적이 단순한 술자리인지, 아니면 정말 긴 하루를 마무리하는 힐링인지에 따라 어울리는 곳이 갈린다는 게 여러 방문자들의 중론이다.
+ </p>
+ <p>
+ 또 하나 중요한 건, 구성원의 나이대와 경력 폭이다. 가양 지역은 신규로 시작한 분들과 오래된 베테랑이 공존하는 구도라서, 누구를 만나느냐에 따라 대화의 결이 확 바뀐다. 이 정보는 온라인에서는 거의 공개되지 않고, 실제로 가본 사람들 사이에서만 구전처럼 돌기 때문에 처음 가는 분들이 놓치기 쉬운 포인트다. 방문 전에 "오늘은 어떤 스타일을 만나고 싶다"라고 요청하면 대부분의 공간에서 최대한 맞춰주려고 노력한다.
+ </p>
+ </section>
 
-            <div class="highlight-note">
-                <strong>✔ 한눈에 보는 시간대별 팁</strong><br>
-                · 이른 시간(7시–9시): 조용한 적응, 1인 방문객 추천, 스니어프 소통<br>
-                · 피크 시간(10시–자자): 활기찬 분위기, 2~4인 그룹에 최적, 예약 필수<br>
-                · 늦은 시간(1시 이후): 한산하거나 집중된 분위기, 사전 확인 우선
-            </div>
+ <div class="highlight-note">
+ <strong>✔ 한눈에 보는 시간대별 팁</strong><br>
+ · 이른 시간(7시–9시): 조용한 적응, 1인 방문객 추천, 스니어프 소통<br>
+ · 피크 시간(10시–자자): 활기찬 분위기, 2~4인 그룹에 최적, 예약 필수<br>
+ · 늦은 시간(1시 이후): 한산하거나 집중된 분위기, 사전 확인 우선
+ </div>
 
-            <section class="content-block">
-                <h2>인원수와 목적에 따라 선택지가 달라진다</h2>
-                <p>
-                    혼자 가는 경우는 분위기 적응이 가장 큰 관건이다. 이때는 구성원이 먼저 다가와서 긴장을 풀어주는 곳을 고르는 게 좋다. 가양 셔츠룸 모임 중에서는 1인 손님의 비율이 꽤 높은 편이 아니라서, 어떤 곳은 오히려 혼자인 손님을 더 챙겨준다. 2명이나 3명이 함께 가는 경우는 테이블 크기와 좌석 배치가 중요하다. 너무 붙어 있으면 대화가 집중되지 않고, 너무 떨어지면 애매해지니까 중간 정도의 거리감이 유지되는 곳이 무난하다.
-                </p>
-                <p>
-                    목적이 비즈니스 미팅인지, 오랜만에 만난 친구들과의 편한 자리인지에 따라서도 선택지가 갈린다. 비즈니스라면 지나치게 시끄럽지 않은 이른 시간대가 무난하고, 구성원도 차분하고 매너 좋은 분들이 있는 곳이 낫다. 반대로 친목 모임이라면 조금 더 자유로운 텐션의 공간이 어울린다. 어느 쪽이든 사전에 "오늘은 이런 자리입니다"라고 한마디 전하면 그에 맞게 준비를 해주는 게 가양 셔츠룸의 대표적인 특징이다.
-                </p>
-            </section>
+ <section class="content-block">
+ <h2>인원수와 목적에 따라 선택지가 달라진다</h2>
+ <p>
+ 혼자 가는 경우는 분위기 적응이 가장 큰 관건이다. 이때는 구성원이 먼저 다가와서 긴장을 풀어주는 곳을 고르는 게 좋다. 가양 셔츠룸 모임 중에서는 1인 손님의 비율이 꽤 높은 편이 아니라서, 어떤 곳은 오히려 혼자인 손님을 더 챙겨준다. 2명이나 3명이 함께 가는 경우는 테이블 크기와 좌석 배치가 중요하다. 너무 붙어 있으면 대화가 집중되지 않고, 너무 떨어지면 애매해지니까 중간 정도의 거리감이 유지되는 곳이 무난하다.
+ </p>
+ <p>
+ 목적이 비즈니스 미팅인지, 오랜만에 만난 친구들과의 편한 자리인지에 따라서도 선택지가 갈린다. 비즈니스라면 지나치게 시끄럽지 않은 이른 시간대가 무난하고, 구성원도 차분하고 매너 좋은 분들이 있는 곳이 낫다. 반대로 친목 모임이라면 조금 더 자유로운 텐션의 공간이 어울린다. 어느 쪽이든 사전에 "오늘은 이런 자리입니다"라고 한마디 전하면 그에 맞게 준비를 해주는 게 가양 셔츠룸의 대표적인 특징이다.
+ </p>
+ </section>
 
-            <section class="content-block">
-                <h2>방문 전에 체크해야 할 실전 포인트</h2>
-                <p>
-                    첫째, 시간대별 예약 소요 시간을 반드시 확인해야 한다. 피크 타임에 걸리면 대기 시간이 길어질 수 있고, 원하던 분위기를 놓칠 수도 있으니 최소 1시간 전에는 연락을 넣는 습관을 들이는 게 좋다. 둘째, 금액대와 결제 방식은 공간마다 조금씩 다르게 운영되기 때문에 전화 문의 시 미리 물어보면 나중에 당황할 일이 없다. 셋째, 복장 규정은 대부분 없지만, 지나치게 캐주얼한 차림보다는 세미 캐주얼 정도가 무난하다는 게 여러 방문자들의 공통된 의견이다.
-                </p>
-                <p>
-                    마지막으로, 가양 셔츠룰 모임은 특정한 '정답'이 있는 곳이 아니라 본인의 취향과 상황을 얼마나 잘 설명하느냐에 따라 만족도가 크게 달라진다. 처음 가는 사람이 실수하는 가장 흔한 경우는 "그냥 알아서 해주세요"라고 말하는 거다. 오히려 솔직하게 "분위기가 밝은 곳이 좋다"거나 "조용히 대화하고 싶다"고 말하면, 그에 맞춰 거의 정확하게 매칭을 해준다. 이것만 기억해도 첫 방문의 성공 확률이 확 올라간다.
-                </p>
-            </section>
-        </main>
+ <section class="content-block">
+ <h2>방문 전에 체크해야 할 실전 포인트</h2>
+ <p>
+ 첫째, 시간대별 예약 소요 시간을 반드시 확인해야 한다. 피크 타임에 걸리면 대기 시간이 길어질 수 있고, 원하던 분위기를 놓칠 수도 있으니 최소 1시간 전에는 연락을 넣는 습관을 들이는 게 좋다. 둘째, 금액대와 결제 방식은 공간마다 조금씩 다르게 운영되기 때문에 전화 문의 시 미리 물어보면 나중에 당황할 일이 없다. 셋째, 복장 규정은 대부분 없지만, 지나치게 캐주얼한 차림보다는 세미 캐주얼 정도가 무난하다는 게 여러 방문자들의 공통된 의견이다.
+ </p>
+ <p>
+ 마지막으로, 가양 셔츠룰 모임은 특정한 '정답'이 있는 곳이 아니라 본인의 취향과 상황을 얼마나 잘 설명하느냐에 따라 만족도가 크게 달라진다. 처음 가는 사람이 실수하는 가장 흔한 경우는 "그냥 알아서 해주세요"라고 말하는 거다. 오히려 솔직하게 "분위기가 밝은 곳이 좋다"거나 "조용히 대화하고 싶다"고 말하면, 그에 맞춰 거의 정확하게 매칭을 해준다. 이것만 기억해도 첫 방문의 성공 확률이 확 올라간다.
+ </p>
+ </section>
+ </main>
 
-        <footer class="q-foot-2mf4">
-            가양 셔츠룰 모음 — 정보 기반 방문자 안내 · 이 페이지는 경험 공유를 기반으로 작성되었습니다.
-        </footer>
-    </div>
+ <footer class="q-foot-2mf4">
+ 가양 셔츠룰 모음 — 정보 기반 방문자 안내 · 이 페이지는 경험 공유를 기반으로 작성되었습니다.
+ </footer>
+ </div>
 </body>
 </html>
